@@ -14,4 +14,9 @@ Built a responsive inventory register with quantity-based availability, editable
 ## Interview topics
 State transitions, derived metrics, input validation, safe DOM rendering, localStorage, CSV escaping and responsive layouts.
 
-Deployment and browser testing pending.
+## Deployment
+Production: https://stockroom-steel.vercel.app/
+
+Source: https://github.com/Darshan-88/stockroom
+
+Vercel production READY. Footer links verified in source. Browser interactions, public HTTP access and mobile layout not independently tested.
